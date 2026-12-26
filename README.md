@@ -57,7 +57,7 @@ i also have stupid things like:
 - [ ] develop better people skills
 - [x] add another thing to this list
 
-# bye 
+# bye ok
 
 - [x] #healing
 - [ ] finding a job
