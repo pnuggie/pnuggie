@@ -15,9 +15,9 @@ code
 ## my children
 [python file system simulator](https://github.com/pnuggie/python-file-system-simulator)
 
-[euv SIMPLIFIED power simulator](https://github.com/pnuggie/euv-power-simulator)
+:star: [euv SIMPLIFIED power simulator](https://github.com/pnuggie/euv-power-simulator)
 
-[the evil twin of said file system simulator (`.chan` files.)](https://github.com/pnuggie/chan-chan)
+:star: [the evil twin of said file system simulator (`.chan` files.)](https://github.com/pnuggie/chan-chan)
 
 [WannaPoop, a fake tkinter malware](https://github.com/pnuggie/wanna-poop)
 
