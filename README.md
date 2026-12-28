@@ -49,7 +49,7 @@ code
 - [ ] learn osint properly
 - [ ] learn ethical hacking and practise in authorised labs. maybe even someones computa (WITH EXPLICIT PERMISSION!!).
 - [ ] work from home <3
-- [ ] become a cybersecurity analyst that earns money
+- [ ] become a cybersecurity analyst thingamabob that earns money
 - [ ] get better at maths
 - [ ] develop better people skills
 - [x] add another thing to this list
