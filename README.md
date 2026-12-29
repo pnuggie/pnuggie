@@ -12,17 +12,6 @@ code
 
 **fun trick!** think of a number between 1 and 10. then x2 it. now x5 the result. divide that by your og number. now take 7 away from it. did you end up with *3*?
 
-## my children
-[python file system simulator](https://github.com/pnuggie/python-file-system-simulator)
-
-:star: [euv SIMPLIFIED power simulator](https://github.com/pnuggie/euv-power-simulator)
-
-:star: [the evil twin of said file system simulator (`.chan` files.)](https://github.com/pnuggie/chan-chan)
-
-[WannaPoop, a fake tkinter malware](https://github.com/pnuggie/wanna-poop)
-
-### more children will arise soon. i cannot be contained.
-
 ## technologies i have subjected myself to
 ### or as the fancy jargon word people say, a ✨tech stack✨[^2]
 
